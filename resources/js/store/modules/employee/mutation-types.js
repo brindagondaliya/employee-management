@@ -1,0 +1,8 @@
+export const SET_EMPLOYEES    = 'SET_EMPLOYEES'
+export const SET_PAGINATION   = 'SET_PAGINATION'
+export const SET_LOADING      = 'SET_LOADING'
+export const SET_FORM_LOADING = 'SET_FORM_LOADING'
+export const SET_ERRORS       = 'SET_ERRORS'
+export const CLEAR_ERRORS     = 'CLEAR_ERRORS'
+export const SET_FILTER       = 'SET_FILTER'
+export const SET_PAGE         = 'SET_PAGE'
